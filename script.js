@@ -1,19 +1,12 @@
-/**
- * ITZFIZZ — script.js
- * GSAP-powered scroll & entrance animations
- */
+/* ITZFIZZ — script.js*/
 
 (function () {
   "use strict";
 
-  /* ─────────────────────────────────────────
-     1. GSAP + ScrollTrigger Registration
-  ───────────────────────────────────────── */
+  /*1. GSAP + ScrollTrigger Registration */
   gsap.registerPlugin(ScrollTrigger);
 
-  /* ─────────────────────────────────────────
-     2. UTILITIES
-  ───────────────────────────────────────── */
+  /* 2. UTILITIES */
 
   /**
    * Linear interpolation — used for smooth car movement
